@@ -1,39 +1,121 @@
-.app{
-  width: 70%;
+.app {
+  width: 95%;
+  max-width: 500px;
   height: auto;
-  margin: auto;
-  margin-top: 8%;
-  font-size: 30px;
+  margin: 10% auto 5%;
+  font-size: 20px;
+  text-align: center;
+  padding: 0 15px;
+  box-sizing: border-box;
 }
 
-.app button{
-  width: 30%;
+.app button {
+  width: 100%;
+  max-width: 250px;
   height: auto;
-  padding: 12px;
+  padding: 12px 20px;
   border: none;
   background-color: green;
-  font-size: 20px;
+  font-size: 16px;
   color: white;
   cursor: pointer;
   border-radius: 10px;
+  display: block;
+  margin: 10px auto;
 }
 
-.counter-app{
-  width: 40%;
+.counter-app {
+  width: 95%;
+  max-width: 400px;
   height: auto;
-  margin: auto;
-  margin-top: 5%;
+  margin: 8% auto 5%;
+  padding: 0 15px;
+  box-sizing: border-box;
 }
 
-.counter-app button{
-  width: 20%;
+.counter-app button {
+  width: 28%;
+  max-width: 80px;
   height: auto;
-  margin: 1%;
+  margin: 5px;
   padding: 12px;
   border: none;
   background-color: black;
-  font-size: 20px;
+  font-size: 16px;
   color: white;
   cursor: pointer;
   border-radius: 10px;
+  flex-shrink: 0;
+}
+
+/* Large Phone / Small Tablet (420px and up) */
+@media screen and (min-width: 420px) {
+  .app {
+    width: 85%;
+    max-width: 600px;
+    font-size: 24px;
+    padding: 0 20px;
+  }
+  
+  .app button {
+    width: 60%;
+    font-size: 18px;
+  }
+  
+  .counter-app {
+    width: 80%;
+    max-width: 500px;
+  }
+  
+  .counter-app button {
+    width: 22%;
+    font-size: 18px;
+  }
+}
+
+/* Tablet (768px and up) */
+@media screen and (min-width: 768px) {
+  .app {
+    width: 70%;
+    max-width: 700px;
+    font-size: 28px;
+    padding: 0 25px;
+  }
+  
+  .app button {
+    width: 40%;
+    font-size: 20px;
+  }
+  
+  .counter-app {
+    width: 60%;
+    max-width: 600px;
+  }
+  
+  .counter-app button {
+    width: 18%;
+    max-width: 90px;
+  }
+}
+
+/* Desktop (1024px and up) */
+@media screen and (min-width: 1024px) {
+  .app {
+    width: 70%;
+    max-width: 800px;
+    font-size: 30px;
+  }
+  
+  .app button {
+    width: 30%;
+  }
+  
+  .counter-app {
+    width: 40%;
+    max-width: 500px;
+  }
+  
+  .counter-app button {
+    width: 20%;
+  }
 }
